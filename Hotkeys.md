@@ -1,4 +1,4 @@
-## Welcome to the drawery wiki!
+## What's about Hotkeys?
 Now I tell you about Hotkeys, that will be accessible in 1.6+
 
 So, let's go:
